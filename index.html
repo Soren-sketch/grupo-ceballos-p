@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grupo Ceballos P</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">
+        <a href="#" data-i18n="hero.title">Grupo Ceballos P</a>
+      </div>
+      <nav class="nav-links">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About Us</a>
+        <a href="#services" data-i18n="nav.services">Solutions</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="privacy-policy.html" data-i18n="nav.privacy">Privacy Policy</a>
+      </nav>
+      <div class="controls">
+        <button id="lang-en" class="lang-btn active">EN</button>
+        <button id="lang-es" class="lang-btn">ES</button>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img src="/images/hero_bg.png" alt="Corporate Background">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 data-i18n="hero.title">Grupo Ceballos P</h1>
+        <p data-i18n="hero.subtitle">Empowering your business to reach new heights. Our dedicated team provides strategic guidance to ensure your enterprise not only meets but exceeds its goals with uncompromising excellence.</p>
+        <a href="#contact" class="btn btn-primary" data-i18n="hero.btn">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="/images/about_us.png" alt="Corporate Team">
+        </div>
+        <div class="about-text">
+          <h2 class="section-title" data-i18n="about.title">Who We Are</h2>
+          <p data-i18n="about.desc">As a premier corporate consultancy, we foster meaningful alliances and drive impactful results. We work hand-in-hand with enterprises to elevate their market presence and maximize the value of their investments. Your growth is our priority, and we are committed to building resilient, long-lasting partnerships that yield sustainable success.</p>
+          <a href="#services" class="btn btn-outline" data-i18n="about.btn">Discover More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-alt">
+      <h2 class="section-title" data-i18n="services.title">Our Professional Solutions</h2>
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="/images/service_consulting.png" alt="Targeted Advertising Management">
+          </div>
+          <h3 data-i18n="services.ppc.title">Targeted Advertising Management</h3>
+          <p data-i18n="services.ppc.desc">Accelerate your customer acquisition with our precision-engineered paid campaigns. Our specialists design compelling ad copy, optimize bid strategies, and deploy advanced targeting methods to ensure maximum ROI and consistent lead generation across all platforms.</p>
+        </div>
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="/images/service_marketing.png" alt="Social Presence Optimization">
+          </div>
+          <h3 data-i18n="services.smm.title">Social Presence Optimization</h3>
+          <p data-i18n="services.smm.desc">Elevate your brand's digital footprint with tailored social media strategies. We analyze market trends and audience behaviors to craft engaging campaigns that build loyalty, enhance visibility, and foster meaningful interactions with your target demographic.</p>
+        </div>
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <img src="/images/service_content.png" alt="Strategic Copywriting">
+          </div>
+          <h3 data-i18n="services.content.title">Strategic Copywriting</h3>
+          <p data-i18n="services.content.desc">Deliver your message with authority and clarity. Our expert writers produce high-quality, SEO-optimized content that resonates with your audience and aligns with industry standards, ensuring your brand communicates its value effectively and professionally.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2 class="section-title" data-i18n="contact.title">Reach Out to Us</h2>
+          <p><strong>Address:</strong> <span data-i18n="contact.real_address">456 Corporate Avenue, Suite 100, Business District, NY, USA</span></p>
+          <p><strong>Email:</strong> <span data-i18n="contact.real_email">grupoceballosp@gmail.com</span></p>
+          <p><strong>Phone:</strong> <span data-i18n="contact.real_phone">+1 800 555 0199</span></p>
+        </div>
+        
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name" data-i18n="contact.name">Name *</label>
+              <input type="text" id="name" required data-i18n-placeholder="contact.name_placeholder" placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="contact.email">Email *</label>
+              <input type="email" id="email" required data-i18n-placeholder="contact.email_placeholder" placeholder="Your corporate email">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone" data-i18n="contact.phone">Phone</label>
+              <input type="tel" id="phone" data-i18n-placeholder="contact.phone_placeholder" placeholder="Your phone number">
+            </div>
+            <div class="form-group">
+              <label for="address" data-i18n="contact.address">Address</label>
+              <input type="text" id="address" data-i18n-placeholder="contact.address_placeholder" placeholder="Your address">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject" data-i18n="contact.subject">Subject</label>
+            <input type="text" id="subject" data-i18n-placeholder="contact.subject_placeholder" placeholder="Inquiry subject">
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n="contact.message">Message *</label>
+            <textarea id="message" rows="5" required data-i18n-placeholder="contact.message_placeholder" placeholder="Write your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="contact.btn">Send Message</button>
+          <p id="form-success" class="success-msg hidden" data-i18n="contact.success">Message received. Our team will be in touch shortly.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p data-i18n="footer.entity">© 2026 Grupo Ceballos P. All rights reserved.</p>
+      <p data-i18n="contact.real_email">grupoceballosp@gmail.com</p>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
